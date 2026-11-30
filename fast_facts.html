@@ -320,74 +320,79 @@
   var degrees = {
    "ugrd": [{
      "year": "2021-22",
-     "B.A.Sc.": 55,
-     "B.Eng.": 676,
-     "B.Eng.BME.": 0,
-     "B.Eng. & Mgmt/Society": 141,
-     "B.Tech.": 282,
-     "none": 0
-   },{
-     "year": "2022-23",
      "B.A.Sc.": 61,
      "B.Eng.": 607,
      "B.Eng.BME.": 21,
      "B.Eng. & Mgmt/Society": 135,
      "B.Tech.": 301,
+     "B.H.Sc.(Honours)": 15,
      "none": 0
    },{
-     "year": "2023-24",
+     "year": "2022-23",
      "B.A.Sc.": 66,
      "B.Eng.": 629,
      "B.Eng.BME.": 83,
      "B.Eng. & Mgmt/Society": 136,
      "B.Tech.": 306,
+     "B.H.Sc.(Honours)": 35,
      "none": 0
     },{
-     "year": "2024-25",
+     "year": "2023-24",
      "B.A.Sc.": 108,
      "B.Eng.": 620,
      "B.Eng.BME.": 96,
      "B.Eng. & Mgmt/Society": 145,
      "B.Tech.": 426,
+     "B.H.Sc.(Honours)": 34,
      "none": 0
     },{
-     "year": "2025-26",
+     "year": "2024-25",
      "B.A.Sc.": 119,
      "B.Eng.": 736,
      "B.Eng.BME.": 106,
      "B.Eng. & Mgmt/Society": 153,
      "B.Tech.": 393,
+     "B.H.Sc.(Honours)": 29,
+     "none": 0
+    },{
+     "year": "2025-26",
+     "B.A.Sc.": 173,
+     "B.Eng.": 684,
+     "B.Eng.BME.": 121,
+     "B.Eng. & Mgmt/Society": 120,
+     "B.Tech.": 364,
+     "B.H.Sc.(Honours)": 33,
      "none": 0
    }],
    "grad": [{
      "year": "2021-22",
-     "M.A.Sc.": 110,
-     "M.Eng.": 159,
-     "Ph.D.": 91,
-     "none": 0
-   }, {
-     "year": "2022-23",
      "M.A.Sc.": 94,
      "M.Eng.": 190,
      "Ph.D.": 93,
      "none": 0
    }, {
-     "year": "2023-24",
+     "year": "2022-23",
      "M.A.Sc.": 100,
      "M.Eng.": 229,
      "Ph.D.": 105,
      "none": 0
     }, {
-     "year": "2024-25",
+     "year": "2023-24",
      "M.A.Sc.": 121,
      "M.Eng.": 242,
      "Ph.D.": 105,
      "none": 0
     }, {
-     "year": "2025-26",
+     "year": "2024-25",
      "M.A.Sc.": 122,
      "M.Eng.": 331,
      "Ph.D.": 98,
+     "none": 0
+     }, {
+     "year": "2025-26",
+     "M.A.Sc.": 108,
+     "M.Eng.": 250,
+     "Ph.D.": 120,
      "none": 0
    }],
   }
@@ -475,7 +480,7 @@
     if (metric_clean == "degrees") {
       chart.data = degrees[edu_level];
       if (edu_level == "ugrd") {
-        LyAxis.max = 1800;
+        LyAxis.max = 1900;
       }
       else {
         LyAxis.max = 650;
