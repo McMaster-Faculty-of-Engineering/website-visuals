@@ -201,10 +201,10 @@
 </script>
 <div class="subjFilter">
   <div class="dropdown">
-    <button id="fixedBTN" class="dropbtn">Enrolment (FTE)</button>
+    <button id="fixedBTN" class="dropbtn">Enrolment (Headcount)</button>
     <div class="dropdown-content">
       <a href="javascript:void(0)"  class="subDrop" id="Degrees Awarded" title="degrees" onclick="highlightSub(this);changeText(this);selectDataset(this.title);">Degrees Awarded</a>
-      <a href="javascript:void(0)"  class="subDrop activeClear" id="Enrolment (FTE)" title="enrolment" onclick="highlightSub(this);changeText(this);selectDataset(this.title);">Enrolment (FTE)</a>
+      <a href="javascript:void(0)"  class="subDrop activeClear" id="Enrolment (Headcount)" title="enrolment" onclick="highlightSub(this);changeText(this);selectDataset(this.title);">Enrolment (Headcount)</a>
       <a href="javascript:void(0)"  class="subDrop" id="Women in Engineering" title="womenEng" onclick="highlightSub(this);changeText(this);selectDataset(this.title);">Women in Engineering</a>
     </div>
   </div>
@@ -486,7 +486,7 @@
     else if (metric_clean == "enrolment") {
       chart.data = enrolment[edu_level];
       if (edu_level == "ugrd") {
-        LyAxis.max = 8000;
+        LyAxis.max = 9000;
       }
       else {
         LyAxis.max = 1500;
@@ -555,6 +555,7 @@
     series_bengbme.show();
     series_bengms.show();
     series_btech.show();
+    series_bhsc.show();
     series_phd.show();
     series_meng.show();
     series_masc.show();
@@ -567,6 +568,7 @@
     chart.series.removeIndex(chart.series.indexOf(series_bengbme)).dispose();
     chart.series.removeIndex(chart.series.indexOf(series_bengms)).dispose();
     chart.series.removeIndex(chart.series.indexOf(series_btech)).dispose();
+    chart.series.removeIndex(chart.series.indexOf(series_bhsc)).dispose();
     chart.series.removeIndex(chart.series.indexOf(series_phd)).dispose();
     chart.series.removeIndex(chart.series.indexOf(series_meng)).dispose();
     chart.series.removeIndex(chart.series.indexOf(series_masc)).dispose();
@@ -662,6 +664,7 @@
     createSeries("B.Eng.BME.", "B.Eng.BME", true, "bengbme", "column", false, "#DBDBDD");
     createSeries("B.Eng. & Mgmt/Society", "B.Eng. & Mgmt/Society", true, "bengms", "column", false, "#D2D755");
     createSeries("B.Tech.", "B.Tech.", true, "btech", "column", false, "#8BD3E6");
+    createSeries("B.H.Sc.(Honours)", "B.H.Sc.(Honours)", true, "bhsc", "column", false, "#D07A5C");
 
     createSeries("M.A.Sc.", "M.A.Sc.", true, "masc", "column", true, "#FECF70");
     createSeries("M.Eng.", "M.Eng.", true, "meng", "column", true, "#7A003D");
@@ -677,6 +680,7 @@
     createSeries("B.Eng.BME.", "B.Eng.BME", true, "bengbme", "line", false, "#DBDBDD");
     createSeries("B.Eng. & Mgmt/Society", "B.Eng. & Mgmt/Society", true, "bengms", "line", false, "#D2D755");
     createSeries("B.Tech.", "B.Tech.", true, "btech", "line", false, "#8BD3E6");
+    createSeries("B.H.Sc.(Honours)", "B.H.Sc.(Honours)", true, "bhsc", "column", false, "#D07A5C");
 
     createSeries("M.A.Sc.", "M.A.Sc.", true, "masc", "line", true, "#FECF70");
     createSeries("M.Eng.", "M.Eng.", true, "meng", "line", true, "#7A003D");
