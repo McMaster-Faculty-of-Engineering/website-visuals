@@ -480,7 +480,7 @@
     if (metric_clean == "degrees") {
       chart.data = degrees[edu_level];
       if (edu_level == "ugrd") {
-        LyAxis.max = 1900;
+        LyAxis.max = 1800;
       }
       else {
         LyAxis.max = 650;
@@ -499,7 +499,7 @@
         LyAxis.max = 10000;
       }
       else {
-        LyAxis.max = 1500;
+        LyAxis.max = 1900;
       }
       LyAxis.numberFormatter = new am4core.NumberFormatter();
       LyAxis.numberFormatter.numberFormat = "#";
@@ -515,7 +515,7 @@
       chart.data = womeneng[edu_level];
       // Change chart settings to suit data
       if (edu_level == "ugrd") {
-        LyAxis.max = 0.8;
+        LyAxis.max = 0.7;
       }
       else {
         LyAxis.max = 0.45;
